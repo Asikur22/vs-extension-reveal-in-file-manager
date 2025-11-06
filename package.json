@@ -1,0 +1,60 @@
+{
+	"name": "reveal-in-file-manager",
+	"displayName": "Reveal in File Manager",
+	"publisher": "asiqur-rahman",
+	"version": "1.0.0",
+	"description": "Quickly reveal the current file in your system's file manager (Finder, Explorer, or File Manager)",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/Asikur22/vs-extension-reveal-in-file-manager"
+	},
+	"license": "MIT",
+	"keywords": [
+		"reveal",
+		"finder",
+		"explorer",
+		"file manager",
+		"context menu",
+		"macos",
+		"windows",
+		"linux"
+	],
+	"engines": {
+		"vscode": "^1.70.0"
+	},
+	"categories": [
+		"Other"
+	],
+	"activationEvents": [
+		"onStartupFinished"
+	],
+	"main": "dist/extension.js",
+	"contributes": {
+		"commands": [
+			{
+				"command": "reveal-in-file-manager.reveal",
+				"title": "Reveal in File Manager"
+			}
+		],
+		"menus": {
+			"editor/context": [
+				{
+					"command": "reveal-in-file-manager.reveal",
+					"when": "resourceScheme == 'file'",
+					"group": "1_modification@100"
+				}
+			]
+		}
+	},
+	"scripts": {
+		"build": "tsc",
+		"watch": "tsc --watch",
+		"package": "vsce package",
+		"vscode:prepublish": "npm run build"
+	},
+	"devDependencies": {
+		"@types/vscode": "^1.70.0",
+		"typescript": "^5.0.0",
+		"vsce": "^2.0.0"
+	}
+}

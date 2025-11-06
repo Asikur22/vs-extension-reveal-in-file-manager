@@ -1,0 +1,28 @@
+# Source files
+src/**
+tsconfig.json
+
+# Build artifacts
+**/*.map
+
+# Development files
+.vscode/**
+.vscode-test/**
+node_modules/**
+
+# Git files
+.git
+.gitignore
+.gitattributes
+
+# Documentation (except README and CHANGELOG)
+*.md
+!README.md
+!CHANGELOG.md
+
+# Misc
+.DS_Store
+*.log
+npm-debug.log*
+.eslintrc*
+.prettierrc*
