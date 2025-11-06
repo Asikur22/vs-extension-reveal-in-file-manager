@@ -4,6 +4,7 @@
 	"publisher": "asiqur-rahman",
 	"version": "1.0.0",
 	"description": "Quickly reveal the current file in your system's file manager (Finder, Explorer, or File Manager)",
+	"icon": "icon.png",
 	"repository": {
 		"type": "git",
 		"url": "https://github.com/Asikur22/vs-extension-reveal-in-file-manager"

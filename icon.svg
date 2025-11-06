@@ -1,0 +1,11 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="64" cy="64" r="64" fill="#007ACC"/>
+
+  <!-- Folder -->
+  <path d="M32 46C32 43.7909 33.7909 42 36 42H52L58 48H92C94.2091 48 96 49.7909 96 52V82C96 84.2091 94.2091 86 92 86H36C33.7909 86 32 84.2091 32 82V46Z" fill="#FFFFFF"/>
+
+  <!-- Arrow/Pointer indicating "reveal" action -->
+  <path d="M64 58L72 66L64 74" stroke="#007ACC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M50 66H72" stroke="#007ACC" stroke-width="4" stroke-linecap="round"/>
+</svg>
