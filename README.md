@@ -4,10 +4,10 @@ A lightweight VS Code extension that adds a convenient context menu option to qu
 
 ## Features
 
-- **Quick Access**: Right-click in any open file editor to reveal it in your file manager
-- **Cross-Platform**: Works seamlessly on macOS (Finder), Windows (Explorer), and Linux (File Manager)
-- **Smart Integration**: Automatically detects your operating system and uses the appropriate file manager
-- **Convenient Placement**: Positioned prominently in the editor context menu, right before "Refactor..."
+-   **Quick Access**: Right-click in any open file editor to reveal it in your file manager
+-   **Cross-Platform**: Works seamlessly on macOS (Finder), Windows (Explorer) and Linux (File Manager)
+-   **Smart Integration**: Automatically detects your operating system and uses the appropriate file manager
+-   **Convenient Placement**: Positioned prominently in the editor context menu, right before "Refactor..."
 
 ## Usage
 
@@ -20,24 +20,27 @@ A lightweight VS Code extension that adds a convenient context menu option to qu
 
 ### Supported File Managers
 
-- **macOS**: Finder
-- **Windows**: File Explorer
-- **Linux**: Default file manager (Nautilus, Dolphin, Thunar, etc.)
+-   **macOS**: Finder
+-   **Windows**: File Explorer
+-   **Linux**: Default file manager (Nautilus, Dolphin, Thunar, etc.)
 
 ## Installation
 
 ### From VS Code Marketplace
+
 1. Open VS Code
 2. Go to Extensions (Cmd+Shift+X / Ctrl+Shift+X)
 3. Search for "Reveal in File Manager"
 4. Click Install
 
 ### From VSIX File
+
 1. Download the `.vsix` file
 2. Open VS Code
 3. Run the command: `code --install-extension reveal-in-file-manager-1.0.0.vsix`
 
 Or via VS Code UI:
+
 1. Go to Extensions
 2. Click the `...` menu at the top
 3. Select "Install from VSIX..."
@@ -45,31 +48,33 @@ Or via VS Code UI:
 
 ## Requirements
 
-- VS Code version 1.70.0 or higher
-- A local file system (does not work with remote or virtual file systems)
+-   VS Code version 1.70.0 or higher
+-   A local file system (does not work with remote or virtual file systems)
 
 ## How It Works
 
 This extension uses VS Code's built-in `revealFileInOS` command, which automatically:
-- Opens Finder on macOS
-- Opens File Explorer on Windows
-- Opens the default file manager on Linux
+
+-   Opens Finder on macOS
+-   Opens File Explorer on Windows
+-   Opens the default file manager on Linux
 
 The file is automatically selected/highlighted when the file manager opens.
 
 ## Why Use This Extension?
 
 While VS Code has a built-in way to reveal files in the file manager from the Explorer sidebar, this extension provides:
-- **Editor-focused access**: Reveal files directly from the editor without switching to the Explorer
-- **Faster workflow**: No need to locate the file in the sidebar first
-- **Better placement**: Positioned prominently in the editor context menu, right before "Refactor..."
-- **Keyboard-friendly**: Use right-click or context menu key while editing
+
+-   **Editor-focused access**: Reveal files directly from the editor without switching to the Explorer
+-   **Faster workflow**: No need to locate the file in the sidebar first
+-   **Better placement**: Positioned prominently in the editor context menu, right before "Refactor..."
+-   **Keyboard-friendly**: Use right-click or context menu key while editing
 
 ## Known Limitations
 
-- Only works with local files (files with `file://` scheme)
-- Does not work with remote files, virtual file systems, or unsaved files
-- Editor context menu only - use VS Code's built-in option in the Explorer sidebar for revealing files from there
+-   Only works with local files (files with `file://` scheme)
+-   Does not work with remote files, virtual file systems, or unsaved files
+-   Editor context menu only - use VS Code's built-in option in the Explorer sidebar for revealing files from there
 
 ## Contributing
 
@@ -82,10 +87,11 @@ This extension is licensed under the [MIT License](LICENSE).
 ## Release Notes
 
 ### 1.0.0
-- Initial release
-- Cross-platform support (macOS, Windows, Linux)
-- Context menu integration in editor and explorer
-- Smart file detection and error handling
+
+-   Initial release
+-   Cross-platform support (macOS, Windows, Linux)
+-   Context menu integration in editor and explorer
+-   Smart file detection and error handling
 
 ---
 
